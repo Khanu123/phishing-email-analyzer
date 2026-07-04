@@ -1,0 +1,15 @@
+From: "IT Support" <support@example-bank.com>
+Reply-To: support-reset@example-bank-security.xyz
+Return-Path: <bounce@mailer.example>
+Authentication-Results: mail.local; spf=fail smtp.mailfrom=example-bank.com; dkim=fail; dmarc=fail
+Subject: Urgent: verify your password to avoid suspended access
+Content-Type: text/plain; charset="utf-8"
+
+Hello,
+
+Your account access will be suspended unless you verify your password today.
+
+Please visit https://example-bank-security.xyz/login to continue.
+
+Regards,
+IT Support
