@@ -13,7 +13,12 @@ SOC analysts investigate suspicious emails every day. This project shows practic
 - Flags suspicious domains and TLDs.
 - Checks SPF/DKIM/DMARC failure indicators.
 - Detects sender and reply-to mismatches.
+- Detects return-path mismatch and sender/link domain mismatch.
 - Scores risk and creates a Markdown report.
+
+## Example Report
+
+See [docs/examples/example_phishing_report.md](docs/examples/example_phishing_report.md) for a rendered sample analysis report.
 
 ## Quick Start
 
@@ -28,8 +33,16 @@ python -m unittest discover -s tests -v
 - Email security fundamentals
 - Header analysis
 - Phishing indicators
+- Authentication result triage
+- Analyst reporting
 - Python parsing
 - SOC-style reporting
+
+## Documentation
+
+- [Case Study](docs/case-study.md)
+- [Interview Notes](INTERVIEW_NOTES.md)
+- [Example Report](docs/examples/example_phishing_report.md)
 
 ## Responsible Use
 
