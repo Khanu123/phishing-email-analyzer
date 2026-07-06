@@ -24,6 +24,10 @@ SOC analysts investigate suspicious emails every day. This project shows practic
 
 See [docs/examples/example_phishing_report.md](docs/examples/example_phishing_report.md) for a rendered sample analysis report.
 
+## Active Roadmap
+
+See [Roadmap](ROADMAP.md) for planned improvements and maintenance direction.
+
 ## Quick Start
 
 ```bash
