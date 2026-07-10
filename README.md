@@ -1,9 +1,18 @@
-# Phishing Email Analyzer
+﻿# Phishing Email Analyzer
 
 ![Project Type](https://img.shields.io/badge/Project-Flagship-blue) ![Focus](https://img.shields.io/badge/Focus-Email%20Security-green) ![Difficulty](https://img.shields.io/badge/Difficulty-Intermediate-orange)
 
 ![Report preview](docs/screenshots/report-preview.png)
 
+## Employer Review
+
+| Area | Evidence |
+| --- | --- |
+| Target role | SOC Analyst / Email Security Analyst |
+| Strongest proof | Phishing indicators, .eml parsing, risk labels, screenshot preview, tests |
+| Start here | [docs/screenshots/report-preview.png](docs/screenshots/report-preview.png) |
+| Deeper review | [docs/employer-review.md](docs/employer-review.md) |
+| Roadmap | [docs/roadmap.md](docs/roadmap.md) |
 Phishing Email Analyzer reviews `.eml` files for common phishing indicators such as urgency language, suspicious URLs, sender/reply-to mismatch, email authentication failures, and risky attachments.
 
 ## Why Employers Like This
