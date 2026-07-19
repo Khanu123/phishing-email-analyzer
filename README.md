@@ -25,8 +25,12 @@ SOC analysts investigate suspicious emails every day. This project shows practic
 - Extracts URLs from message bodies.
 - Flags suspicious domains and TLDs.
 - Checks SPF/DKIM/DMARC failure indicators.
+- Parses SPF, DKIM, and DMARC outcomes separately, including soft and temporary failures.
 - Detects sender and reply-to mismatches.
 - Detects return-path mismatch and sender/link domain mismatch.
+- Flags IP-literal, punycode, credential-bearing, suspicious-TLD, and uncommon-port URLs.
+- Captures attachment type, size, and SHA-256 evidence without executing content.
+- Reviews Message-ID alignment and preserves the Received-header chain for investigation.
 - Scores risk and creates a Markdown report.
 
 ## Example Report
@@ -49,6 +53,7 @@ python -m unittest discover -s tests -v
 
 - Email security fundamentals
 - Header analysis
+- Safe attachment hashing and IOC extraction
 - Phishing indicators
 - Authentication result triage
 - Analyst reporting

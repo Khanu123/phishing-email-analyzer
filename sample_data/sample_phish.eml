@@ -1,6 +1,9 @@
 From: "IT Support" <support@example-bank.com>
 Reply-To: support-reset@example-bank-security.xyz
 Return-Path: <bounce@mailer.example>
+Received: from mail.example-bank-security.xyz (203.0.113.55) by mail.local with ESMTPS; Tue, 07 Jul 2026 10:15:00 +0100
+Message-ID: <reset-20260707@mailer.example>
+Date: Tue, 07 Jul 2026 10:14:50 +0100
 Authentication-Results: mail.local; spf=fail smtp.mailfrom=example-bank.com; dkim=fail; dmarc=fail
 Subject: Urgent: verify your password to avoid suspended access
 Content-Type: text/plain; charset="utf-8"
